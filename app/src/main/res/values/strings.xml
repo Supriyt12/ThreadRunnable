@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ThreadRunnable</string>
+    <string name="textview">TextViev</string>
+    <string name="button">Button</string>
+</resources>
